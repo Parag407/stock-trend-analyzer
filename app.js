@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════
-   WealthWize — Shared Application Logic
+   Stock Trend Analyzer — Shared Application Logic
    ═══════════════════════════════════════════════════ */
 
 const COLORS = { gold: '#D4AF37', goldLight: '#F9E79F', emerald: '#10B981', red: '#EF4444', bg: '#05100B' };
@@ -57,10 +57,10 @@ let state = {
     ],
 };
 
-function saveState() { localStorage.setItem('wealthwize_v2', JSON.stringify(state)); }
+function saveState() { localStorage.setItem('stock_trend_analyzer_v2', JSON.stringify(state)); }
 
 function loadState() {
-    const saved = localStorage.getItem('wealthwize_v2');
+    const saved = localStorage.getItem('stock_trend_analyzer_v2');
     if (saved) {
         const parsed = JSON.parse(saved);
         state = { ...state, ...parsed };

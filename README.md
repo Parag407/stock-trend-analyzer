@@ -1,6 +1,6 @@
-# WealthWize 📈
+# Stock Trend Analyzer 📈
 
-WealthWize is a premium, high-fidelity simulated portfolio management and stock market analysis dashboard. Built to rival professional institutional tools, it offers users a comprehensive suite of features to track holdings, analyze technical indicators, and simulate trades in a sleek, highly responsive environment.
+Stock Trend Analyzer is a premium, high-fidelity simulated portfolio management and stock market analysis dashboard. Built to rival professional institutional tools, it offers users a comprehensive suite of features to track holdings, analyze technical indicators, and simulate trades in a sleek, highly responsive environment.
 
 ---
 

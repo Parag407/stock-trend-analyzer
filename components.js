@@ -8,7 +8,7 @@ function getSidebarHTML() {
         <div class="sidebar-logo">
             <div class="sidebar-logo-icon"><i class="fas fa-chart-line"></i></div>
             <div>
-                <h1>WEALTHWIZE</h1>
+                <h1>STOCK TREND ANALYZER</h1>
                 <p>Portfolio Intelligence</p>
             </div>
         </div>

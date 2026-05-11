@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WealthWize | Settings</title>
+    <title>Stock Trend Analyzer | Settings</title>
     <meta name="description" content="Manage your account settings and preferences">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -115,7 +115,7 @@
                     <div style="background:rgba(239,68,68,0.06);border:1px solid rgba(239,68,68,0.15);border-radius:14px;padding:20px;">
                         <p style="font-size:13px;font-weight:700;margin-bottom:4px;">Clear All Data</p>
                         <p style="font-size:11px;color:var(--text-muted);margin-bottom:12px;">Remove all saved data including portfolio, watchlist, and alerts.</p>
-                        <button class="btn-ghost" style="border-color:rgba(239,68,68,0.3);color:var(--red);" onclick="if(confirm('Delete ALL data? This cannot be undone.')){localStorage.removeItem('wealthwize_v2');location.reload();}">DELETE ALL DATA</button>
+                        <button class="btn-ghost" style="border-color:rgba(239,68,68,0.3);color:var(--red);" onclick="if(confirm('Delete ALL data? This cannot be undone.')){localStorage.removeItem('stock_trend_analyzer_v2');location.reload();}">DELETE ALL DATA</button>
                     </div>
                 </div>
             </div>
@@ -180,7 +180,7 @@
     function exportData() {
         const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
         const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
-        a.download = 'wealthwize_backup.json'; a.click();
+        a.download = 'stock_trend_analyzer_backup.json'; a.click();
     }
 
     function importData(e) {
